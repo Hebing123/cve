@@ -4,6 +4,12 @@ This repository collects vulnerability reports originally filed as GitHub issues
 
 > 本仓库将原 GitHub Issues 中的漏洞报告按产品整理为独立文件夹；截图仍保留原始外链。
 
+## About
+
+All vulnerabilities in this repository were discovered and reported by us. They are original findings submitted by the repository owner, not aggregated or copied from third parties.
+
+> 本漏洞库收录的全部漏洞均由我们自行发现并提交，并非转载或汇总第三方内容。
+
 ## 115cms
 
 | CVE | Type | Version | Issue | Report |
@@ -343,16 +349,11 @@ This repository collects vulnerability reports originally filed as GitHub issues
 | --- | --- | --- | --- | --- |
 | CVE-2024-29273 | Stored XSS | 2.02.1 SC UTF8 | [#26](https://github.com/Hebing123/cve/issues/26) | [CVE-2024-29273_stored-xss](reports/dzzoffice/CVE-2024-29273_stored-xss/) |
 
-## emlog
-
-| CVE | Type | Version | Issue | Report |
-| --- | --- | --- | --- | --- |
-| CVE-2026-22799 | Arbitrary File Upload | v2.6.1 | [#95](https://github.com/Hebing123/cve/issues/95) | [CVE-2026-22799_arbitrary-file-upload](reports/emlog/CVE-2026-22799_arbitrary-file-upload/) |
-
 ## emlog pro
 
 | CVE | Type | Version | Issue | Report |
 | --- | --- | --- | --- | --- |
+| CVE-2026-22799 | Arbitrary File Upload | v2.6.1 | [#95](https://github.com/Hebing123/cve/issues/95) | [CVE-2026-22799_arbitrary-file-upload](reports/emlog%20pro/CVE-2026-22799_arbitrary-file-upload/) |
 | CVE-2024-12841, CVE-2024-12842, CVE-2024-12843, CVE-2024-12844 | Multiple Reflected XSS | 2.4.1 | [#81](https://github.com/Hebing123/cve/issues/81) | [CVE-2024-12841_multiple-reflected-xss](reports/emlog%20pro/CVE-2024-12841_multiple-reflected-xss/) |
 | CVE-2024-12845 | Reflected XSS | 2.4.1 | [#80](https://github.com/Hebing123/cve/issues/80) | [CVE-2024-12845_reflected-xss](reports/emlog%20pro/CVE-2024-12845_reflected-xss/) |
 | CVE-2024-12846 | Stored XSS | 2.4.1 | [#82](https://github.com/Hebing123/cve/issues/82) | [CVE-2024-12846_stored-xss](reports/emlog%20pro/CVE-2024-12846_stored-xss/) |
