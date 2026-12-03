@@ -10,7 +10,6 @@ This page lists only high-impact vulnerabilities (CVSS ≥ 7.0 or EPSS ≥ 5%). 
 
 > 本页仅列出 CVSS ≥ 7.0 或 EPSS ≥ 5% 的重点漏洞；全部 95 份报告见 [INDEX.md](INDEX.md)。
 
-
 ## Critical (CVSS ≥ 9.0)
 
 | Product | CVE | Type | CVSS | EPSS | Report |
@@ -40,4 +39,4 @@ This page lists only high-impact vulnerabilities (CVSS ≥ 7.0 or EPSS ≥ 5%). 
 
 | Product | CVE | Type | CVSS | EPSS | Report |
 | --- | --- | --- | --- | --- | --- |
-| VvvebJs | CVE-2024-29272 | XSS (Reflected) | 6.5 | 9.37% | [Report](reports/VvvebJs/CVE-2024-29272_reflected-xss/) |
+| VvvebJs | CVE-2024-29272 | File Upload | 6.5 | 9.37% | [Report](reports/VvvebJs/CVE-2024-29272_arbitrary-file-upload/) |

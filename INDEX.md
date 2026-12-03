@@ -291,8 +291,8 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| CVE-2024-29272 | Reflected XSS | 1.7.4 | 6.5 | 9.37% | [#25](https://github.com/Hebing123/cve/issues/25) | [CVE-2024-29272_reflected-xss](reports/VvvebJs/CVE-2024-29272_reflected-xss/) |
-| CVE-2024-29271 | Arbitrary File Upload | 1.7.4 | 6.1 | 0.56% | [#24](https://github.com/Hebing123/cve/issues/24) | [CVE-2024-29271_arbitrary-file-upload](reports/VvvebJs/CVE-2024-29271_arbitrary-file-upload/) |
+| CVE-2024-29272 | Arbitrary File Upload | 1.7.4 | 6.5 | 9.37% | [#24](https://github.com/Hebing123/cve/issues/24) | [CVE-2024-29272_arbitrary-file-upload](reports/VvvebJs/CVE-2024-29272_arbitrary-file-upload/) |
+| CVE-2024-29271 | Reflected XSS | 1.7.4 | 6.1 | 0.56% | [#25](https://github.com/Hebing123/cve/issues/25) | [CVE-2024-29271_reflected-xss](reports/VvvebJs/CVE-2024-29271_reflected-xss/) |
 
 ## Webasyst
 
