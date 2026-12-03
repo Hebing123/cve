@@ -6,7 +6,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| CVE-2024-11488, CVE-2024-11489, CVE-2024-11490, CVE-2024-11491, CVE-2024-11492, CVE-2024-11493 | Multiple Reflected XSS | v8 20240807 | 3.5 | 0.44% | [#70](https://github.com/Hebing123/cve/issues/70) | [CVE-2024-11488_multiple-reflected-xss](reports/115cms/CVE-2024-11488_multiple-reflected-xss/) |
+| CVE-2024-11488–11493 | Multiple Reflected XSS | v8 20240807 | 3.5 | 0.44% | [#70](https://github.com/Hebing123/cve/issues/70) | [CVE-2024-11488_multiple-reflected-xss](reports/115cms/CVE-2024-11488_multiple-reflected-xss/) |
 
 ## 123Solar
 
@@ -46,7 +46,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
 | CVE-2024-44725 | SQL Injection | v5.4 | 7.2 | 0.47% | [#69](https://github.com/Hebing123/cve/issues/69) | [CVE-2024-44725_sql-injection](reports/AutoCMS/CVE-2024-44725_sql-injection/) |
-| CVE-2024-44724, CVE-2024-8866 | XSS and RCE | v5.4 | 7.2 | 0.63% | [#68](https://github.com/Hebing123/cve/issues/68) | [CVE-2024-44724_xss-and-rce](reports/AutoCMS/CVE-2024-44724_xss-and-rce/) |
+| CVE-2024-8866, 44724 | XSS and RCE | v5.4 | 7.2 | 0.63% | [#68](https://github.com/Hebing123/cve/issues/68) | [CVE-2024-44724_xss-and-rce](reports/AutoCMS/CVE-2024-44724_xss-and-rce/) |
 
 ## ClassCMS
 
@@ -83,7 +83,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
 | CVE-2023-49494 | Reflected XSS | V5.7.111 | 6.1 | 1.15% | [#3](https://github.com/Hebing123/cve/issues/3) | [CVE-2023-49494_reflected-xss](reports/DedeCMS/CVE-2023-49494_reflected-xss/) |
-| CVE-2023-49492, CVE-2023-49493 | Reflected XSS | V5.7.111 | 6.1 | 0.43% | [#2](https://github.com/Hebing123/cve/issues/2) | [CVE-2023-49492_reflected-xss](reports/DedeCMS/CVE-2023-49492_reflected-xss/) |
+| CVE-2023-49492–49493 | Reflected XSS | V5.7.111 | 6.1 | 0.43% | [#2](https://github.com/Hebing123/cve/issues/2) | [CVE-2023-49492_reflected-xss](reports/DedeCMS/CVE-2023-49492_reflected-xss/) |
 | CVE-2024-12183 | Stored XSS | V5.7.116 | 3.5 | 0.46% | [#79](https://github.com/Hebing123/cve/issues/79) | [CVE-2024-12183_stored-xss](reports/DedeCMS/CVE-2024-12183_stored-xss/) |
 | CVE-2024-12182 | Stored XSS | V5.7.116 | 3.5 | 0.44% | [#78](https://github.com/Hebing123/cve/issues/78) | [CVE-2024-12182_stored-xss](reports/DedeCMS/CVE-2024-12182_stored-xss/) |
 | CVE-2024-12181 | Stored XSS | V5.7.116 | 3.5 | 0.44% | [#77](https://github.com/Hebing123/cve/issues/77) | [CVE-2024-12181_stored-xss](reports/DedeCMS/CVE-2024-12181_stored-xss/) |
@@ -117,7 +117,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| CVE-2024-22927, CVE-2024-23031, CVE-2024-23032, CVE-2024-23033, CVE-2024-23034 | Multiple Reflected XSS | V1.6.5 | 6.1 | 1.02% | [#12](https://github.com/Hebing123/cve/issues/12) | [CVE-2024-22927_multiple-reflected-xss](reports/EyouCMS/CVE-2024-22927_multiple-reflected-xss/) |
+| CVE-2024-22927, 23031–23034 | Multiple Reflected XSS | V1.6.5 | 6.1 | 1.02% | [#12](https://github.com/Hebing123/cve/issues/12) | [CVE-2024-22927_multiple-reflected-xss](reports/EyouCMS/CVE-2024-22927_multiple-reflected-xss/) |
 | CVE-2023-41597 | Reflected XSS | v1.6.2 | 6.1 | 1.29% | [#7](https://github.com/Hebing123/cve/issues/7) | [CVE-2023-41597_reflected-xss](reports/EyouCMS/CVE-2023-41597_reflected-xss/) |
 
 ## FastAdmin
@@ -159,7 +159,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| CVE-2024-25807, CVE-2024-25808 | CSRF + Reflected XSS | 3.1.6 | 8.3 | 0.46% | [#17](https://github.com/Hebing123/cve/issues/17) | [CVE-2024-25807_csrf-reflected-xss](reports/Lychee/CVE-2024-25807_csrf-reflected-xss/) |
+| CVE-2024-25807–25808 | CSRF + Reflected XSS | 3.1.6 | 8.3 | 0.46% | [#17](https://github.com/Hebing123/cve/issues/17) | [CVE-2024-25807_csrf-reflected-xss](reports/Lychee/CVE-2024-25807_csrf-reflected-xss/) |
 
 ## MTab Bookmark
 
@@ -219,7 +219,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| CVE-2024-30878, CVE-2024-30879, CVE-2024-30880, CVE-2024-30883 | Multiple Reflected XSS | 2.6.43 | 6.1 | 0.49% | [#36](https://github.com/Hebing123/cve/issues/36) | [CVE-2024-30878_multiple-reflected-xss](reports/RageFrame2/CVE-2024-30878_multiple-reflected-xss/) |
+| CVE-2024-30878–30880, 30883 | Multiple Reflected XSS | 2.6.43 | 6.1 | 0.49% | [#36](https://github.com/Hebing123/cve/issues/36) | [CVE-2024-30878_multiple-reflected-xss](reports/RageFrame2/CVE-2024-30878_multiple-reflected-xss/) |
 
 ## Revive Adserver
 
@@ -319,7 +319,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
-| CVE-2025-2711, CVE-2025-2712 | Reflected XSS | V5.0 | 4.3 | 0.96% | [#86](https://github.com/Hebing123/cve/issues/86) | [CVE-2025-2711_reflected-xss](reports/Yonyou%20UFIDA%20ERP-NC/CVE-2025-2711_reflected-xss/) |
+| CVE-2025-2711–2712 | Reflected XSS | V5.0 | 4.3 | 0.96% | [#86](https://github.com/Hebing123/cve/issues/86) | [CVE-2025-2711_reflected-xss](reports/Yonyou%20UFIDA%20ERP-NC/CVE-2025-2711_reflected-xss/) |
 | CVE-2025-2710 | Reflected XSS | V5.0 | 4.3 | 0.96% | [#85](https://github.com/Hebing123/cve/issues/85) | [CVE-2025-2710_reflected-xss](reports/Yonyou%20UFIDA%20ERP-NC/CVE-2025-2710_reflected-xss/) |
 | CVE-2025-2709 | Reflected XSS | V5.0 | 4.3 | 0.96% | [#84](https://github.com/Hebing123/cve/issues/84) | [CVE-2025-2709_reflected-xss](reports/Yonyou%20UFIDA%20ERP-NC/CVE-2025-2709_reflected-xss/) |
 
@@ -346,7 +346,7 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
 | CVE-2024-12846 | Stored XSS | 2.4.1 | 4.3 | 0.44% | [#82](https://github.com/Hebing123/cve/issues/82) | [CVE-2024-12846_stored-xss](reports/emlog%20pro/CVE-2024-12846_stored-xss/) |
-| CVE-2024-12841, CVE-2024-12842, CVE-2024-12843, CVE-2024-12844 | Multiple Reflected XSS | 2.4.1 | 4.3 | 0.43% | [#81](https://github.com/Hebing123/cve/issues/81) | [CVE-2024-12841_multiple-reflected-xss](reports/emlog%20pro/CVE-2024-12841_multiple-reflected-xss/) |
+| CVE-2024-12841–12844 | Multiple Reflected XSS | 2.4.1 | 4.3 | 0.43% | [#81](https://github.com/Hebing123/cve/issues/81) | [CVE-2024-12841_multiple-reflected-xss](reports/emlog%20pro/CVE-2024-12841_multiple-reflected-xss/) |
 | CVE-2024-12845 | Reflected XSS | 2.4.1 | 3.5 | 0.40% | [#80](https://github.com/Hebing123/cve/issues/80) | [CVE-2024-12845_reflected-xss](reports/emlog%20pro/CVE-2024-12845_reflected-xss/) |
 | CVE-2026-22799 | Arbitrary File Upload | v2.6.1 | — | 0.74% | [#95](https://github.com/Hebing123/cve/issues/95) | [CVE-2026-22799_arbitrary-file-upload](reports/emlog%20pro/CVE-2026-22799_arbitrary-file-upload/) |
 
