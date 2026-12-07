@@ -1,6 +1,6 @@
 # Full Index
 
-All 95 reports, grouped by product. See [README.md](README.md) for the high-impact list.
+All 96 reports, grouped by product. See [README.md](README.md) for the high-impact list.
 
 ## 115cms
 
@@ -133,6 +133,12 @@ All 95 reports, grouped by product. See [README.md](README.md) for the high-impa
 | --- | --- | --- | --- | --- | --- | --- |
 | CVE-2024-30885 | Reflected XSS | v7.6.3 | 6.1 | 0.50% | [#29](https://github.com/Hebing123/cve/issues/29) | [CVE-2024-30885_reflected-xss](reports/HadSky/CVE-2024-30885_reflected-xss/) |
 | CVE-2024-30886 | Stored XSS | v7.6.3 | 5.4 | 0.33% | [#30](https://github.com/Hebing123/cve/issues/30) | [CVE-2024-30886_stored-xss](reports/HadSky/CVE-2024-30886_stored-xss/) |
+
+## Immich
+
+| CVE | Type | Version | CVSS | EPSS | Issue | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | Partner archive metadata disclosure (GHSA-mrv9-46r7-q24w) | 3.4.2 | 4.3 | — | [#98](https://github.com/Hebing123/cve/issues/98) | [GH-98_partner-archive-search-metadata](reports/Immich/GH-98_partner-archive-search-metadata/) |
 
 ## KodExplorer
 
