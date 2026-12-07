@@ -133,6 +133,12 @@ All 97 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE-2024-7453 | Stored XSS | 1.5.0.20240328 | 2.4 | 0.45% | [#66](https://github.com/Hebing123/cve/issues/66) | [CVE-2024-7453_stored-xss-issue-66](reports/FastAdmin/CVE-2024-7453_stored-xss-issue-66/) |
 | CVE-2024-7453 | Stored XSS | 1.5.0.20240328 | 2.4 | 0.45% | [#65](https://github.com/Hebing123/cve/issues/65) | [CVE-2024-7453_stored-xss-issue-65](reports/FastAdmin/CVE-2024-7453_stored-xss-issue-65/) |
 
+## Firefly III
+
+| CVE | Type | Version | CVSS | EPSS | Issue | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | Pre-2FA session can trigger global /flush (GHSA-x5w6-8w2p-cv9w) | 6.4.3–6.7.15 | 5.4 | — | [#100](https://github.com/Hebing123/cve/issues/100) | [GH-100_pre2fa-global-flush](reports/Firefly%20III/GH-100_pre2fa-global-flush/) |
+
 ## HadSky
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
