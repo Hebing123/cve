@@ -1,6 +1,6 @@
 # Full Index
 
-All 96 reports, grouped by product. See [README.md](README.md) for the high-impact list.
+All 97 reports, grouped by product. See [README.md](README.md) for the high-impact list.
 
 ## 115cms
 
@@ -34,6 +34,12 @@ All 96 reports, grouped by product. See [README.md](README.md) for the high-impa
 | --- | --- | --- | --- | --- | --- | --- |
 | CVE-2024-41665 | Stored XSS | 6.5.0 | — | — | [#61](https://github.com/Hebing123/cve/issues/61) | [CVE-2024-41665_stored-xss](reports/Ampache/CVE-2024-41665_stored-xss/) |
 | CVE-2024-28852 | Multiple Reflected XSS | 6.2.1 | — | — | [#22](https://github.com/Hebing123/cve/issues/22) | [CVE-2024-28852_multiple-reflected-xss](reports/Ampache/CVE-2024-28852_multiple-reflected-xss/) |
+
+## AnythingLLM
+
+| CVE | Type | Version | CVSS | EPSS | Issue | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | Default JWT secret → forged admin JWT (GHSA-jq5j-fpc7-wcmf) | 1.20.0 | 9.8 | — | [#99](https://github.com/Hebing123/cve/issues/99) | [GH-99_default-jwt-secret](reports/AnythingLLM/GH-99_default-jwt-secret/) |
 
 ## Atmail
 
