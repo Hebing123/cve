@@ -8,7 +8,7 @@ All vulnerabilities in this repository were discovered and reported by us. They 
 
 This page lists only high-impact vulnerabilities (CVSS ≥ 7.0 or EPSS ≥ 5%). See [INDEX.md](INDEX.md) for the full list.
 
-> 本页仅列出 CVSS ≥ 7.0 或 EPSS ≥ 5% 的重点漏洞；全部 95 份报告见 [INDEX.md](INDEX.md)。
+> 本页仅列出 CVSS ≥ 7.0 或 EPSS ≥ 5% 的重点漏洞；全部 97 份报告见 [INDEX.md](INDEX.md)。
 
 ## Critical (CVSS ≥ 9.0)
 
