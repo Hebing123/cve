@@ -146,6 +146,12 @@ All 97 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE-2024-30885 | Reflected XSS | v7.6.3 | 6.1 | 0.50% | [#29](https://github.com/Hebing123/cve/issues/29) | [CVE-2024-30885_reflected-xss](reports/HadSky/CVE-2024-30885_reflected-xss/) |
 | CVE-2024-30886 | Stored XSS | v7.6.3 | 5.4 | 0.33% | [#30](https://github.com/Hebing123/cve/issues/30) | [CVE-2024-30886_stored-xss](reports/HadSky/CVE-2024-30886_stored-xss/) |
 
+## HedgeDoc
+
+| CVE | Type | Version | CVSS | EPSS | Issue | Report |
+| --- | --- | --- | --- | --- | --- | --- |
+| — | Unauthenticated Heap OOM (SVG upload) | 1.12.3 | 7.5 | — | [#102](https://github.com/Hebing123/cve/issues/102) | [GH-102_svg-upload-heap-oom](reports/HedgeDoc/GH-102_svg-upload-heap-oom/) |
+
 ## Immich
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
