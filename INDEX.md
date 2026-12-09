@@ -35,12 +35,6 @@ All 97 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE-2024-41665 | Stored XSS | 6.5.0 | — | — | [#61](https://github.com/Hebing123/cve/issues/61) | [CVE-2024-41665_stored-xss](reports/Ampache/CVE-2024-41665_stored-xss/) |
 | CVE-2024-28852 | Multiple Reflected XSS | 6.2.1 | — | — | [#22](https://github.com/Hebing123/cve/issues/22) | [CVE-2024-28852_multiple-reflected-xss](reports/Ampache/CVE-2024-28852_multiple-reflected-xss/) |
 
-## AnythingLLM
-
-| CVE | Type | Version | CVSS | EPSS | Issue | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | Default JWT secret → forged admin JWT (GHSA-jq5j-fpc7-wcmf) | 1.20.0 | 9.8 | — | [#99](https://github.com/Hebing123/cve/issues/99) | [GH-99_default-jwt-secret](reports/AnythingLLM/GH-99_default-jwt-secret/) |
-
 ## Atmail
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
@@ -133,30 +127,12 @@ All 97 reports, grouped by product. See [README.md](README.md) for the high-impa
 | CVE-2024-7453 | Stored XSS | 1.5.0.20240328 | 2.4 | 0.45% | [#66](https://github.com/Hebing123/cve/issues/66) | [CVE-2024-7453_stored-xss-issue-66](reports/FastAdmin/CVE-2024-7453_stored-xss-issue-66/) |
 | CVE-2024-7453 | Stored XSS | 1.5.0.20240328 | 2.4 | 0.45% | [#65](https://github.com/Hebing123/cve/issues/65) | [CVE-2024-7453_stored-xss-issue-65](reports/FastAdmin/CVE-2024-7453_stored-xss-issue-65/) |
 
-## Firefly III
-
-| CVE | Type | Version | CVSS | EPSS | Issue | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | Pre-2FA session can trigger global /flush (GHSA-x5w6-8w2p-cv9w) | 6.4.3–6.7.15 | 5.4 | — | [#100](https://github.com/Hebing123/cve/issues/100) | [GH-100_pre2fa-global-flush](reports/Firefly%20III/GH-100_pre2fa-global-flush/) |
-
 ## HadSky
 
 | CVE | Type | Version | CVSS | EPSS | Issue | Report |
 | --- | --- | --- | --- | --- | --- | --- |
 | CVE-2024-30885 | Reflected XSS | v7.6.3 | 6.1 | 0.50% | [#29](https://github.com/Hebing123/cve/issues/29) | [CVE-2024-30885_reflected-xss](reports/HadSky/CVE-2024-30885_reflected-xss/) |
 | CVE-2024-30886 | Stored XSS | v7.6.3 | 5.4 | 0.33% | [#30](https://github.com/Hebing123/cve/issues/30) | [CVE-2024-30886_stored-xss](reports/HadSky/CVE-2024-30886_stored-xss/) |
-
-## HedgeDoc
-
-| CVE | Type | Version | CVSS | EPSS | Issue | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | Unauthenticated Heap OOM (SVG upload) | 1.12.3 | 7.5 | — | [#102](https://github.com/Hebing123/cve/issues/102) | [GH-102_svg-upload-heap-oom](reports/HedgeDoc/GH-102_svg-upload-heap-oom/) |
-
-## Immich
-
-| CVE | Type | Version | CVSS | EPSS | Issue | Report |
-| --- | --- | --- | --- | --- | --- | --- |
-| — | Partner archive metadata disclosure (GHSA-mrv9-46r7-q24w) | 3.4.2 | 4.3 | — | [#98](https://github.com/Hebing123/cve/issues/98) | [GH-98_partner-archive-search-metadata](reports/Immich/GH-98_partner-archive-search-metadata/) |
 
 ## KodExplorer
 
